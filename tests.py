@@ -1,4 +1,5 @@
 #!/usr/bin/env python
+import utils.session
 from datetime import datetime, timezone, timedelta
 import unittest
 from app import create_app, db
